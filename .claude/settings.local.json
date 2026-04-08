@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nslookup ac-mhz9reu-shard-00-00.cnbyggw.mongodb.net)",
+      "Bash(nslookup ac-mhz9reu-shard-00-01.cnbyggw.mongodb.net)",
+      "Bash(npm start:*)",
+      "Bash(code:*)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 66944)",
+      "Bash(taskkill //F //PID 57232)",
+      "Bash(curl -s \"http://localhost:5000/api/properties\")",
+      "Bash(npm run:*)",
+      "Bash(start:*)",
+      "Bash(curl:*)",
+      "Bash(findstr :5000)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(xargs -r cmd /c \"taskkill /PID {} /F\")",
+      "Bash(powershell:*)",
+      "Bash(xargs grep:*)",
+      "Read(//c/Users/ANMOLK~1/AppData/Local/Temp/claude/C--Users-AnmolKirtiwardhan-real-estate-ai/acbf0eb3-f56c-4c5f-9df4-b01d8313ccfb/tasks/**)",
+      "Read(//c/Users/AnmolKirtiwardhan/AppData/Local/Temp/claude/C--Users-AnmolKirtiwardhan-real-estate-ai/acbf0eb3-f56c-4c5f-9df4-b01d8313ccfb/tasks/**)",
+      "Bash(cpio -pdm /c/Users/AnmolKirtiwardhan/real-estate-ai/frontend/)",
+      "Bash(robocopy C:\\\\Users\\\\AnmolKirtiwardhan\\\\frontend:*)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}

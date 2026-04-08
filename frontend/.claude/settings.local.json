@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm start:*)",
+      "Bash(node src/scripts/seedProperties.js)",
+      "Bash(curl -s \"http://localhost:5000/api/properties?isPremium=false\")",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); const j=JSON.parse\\(d\\); console.log\\('Total:', j.count\\); j.properties.forEach\\(p=>console.log\\(p.isPremium, p.title\\)\\)\")",
+      "Bash(npx kill-port:*)",
+      "Bash(node server.js)",
+      "Bash(node -e ':*)",
+      "Bash(curl -s \"http://localhost:5000/api/properties?isPremium=false&location=dublin\")",
+      "Bash(curl -s \"http://localhost:5000/api/properties?listingType=sale&location=galway\")",
+      "Bash(curl -s \"http://localhost:5000/api/properties?listingType=rent&isPremium=false&location=dublin\")",
+      "Bash(node -e \"process.stdin.resume\\(\\);let d='';process.stdin.on\\('data',c=>d+=c\\);process.stdin.on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);console.log\\('Non-premium rent Dublin → Count:',j.count,\\(j.properties||[]\\).map\\(p=>p.title\\).join\\(', '\\)\\);}\\)\")",
+      "Bash(curl -s \"http://localhost:5000/api/properties?listingType=sale&propertyType=3BHK&location=bray\")",
+      "Bash(node -e \"process.stdin.resume\\(\\);let d='';process.stdin.on\\('data',c=>d+=c\\);process.stdin.on\\('end',\\(\\)=>{const j=JSON.parse\\(d\\);console.log\\('3BHK sale Bray → Count:',j.count,\\(j.properties||[]\\).map\\(p=>p.title\\).join\\(', '\\)\\);}\\);\")",
+      "Bash(npm install:*)",
+      "Bash(code .:*)",
+      "Bash(xargs grep:*)",
+      "Bash(find:*)",
+      "Bash(start:*)",
+      "Bash(node -e \"const pkg = require\\('./node_modules/react/package.json'\\); console.log\\('react:', pkg.version\\)\")",
+      "Bash(node -e \"const pkg = require\\('./node_modules/react-i18next/package.json'\\); console.log\\('react-i18next:', pkg.version\\)\")",
+      "Bash(node -e \"const pkg = require\\('./node_modules/i18next/package.json'\\); console.log\\('i18next:', pkg.version\\)\")",
+      "Bash(npx react-scripts:*)",
+      "Bash(curl -s http://localhost:5000/api/health)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s \"http://localhost:5000/api/properties?listingType=sale\")",
+      "WebFetch(domain:localhost)",
+      "Bash(grep:*)"
+    ]
+  }
+}
